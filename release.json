@@ -1,13 +1,13 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "minMacOS": "14.0",
   "arch": "Apple Silicon (arm64)",
-  "dmgFile": "plaakz-1.4.0-arm64.dmg",
-  "dmgUrl": "https://github.com/peskovsky18/plaakz/releases/download/v1.4.0/plaakz-1.4.0-arm64.dmg",
-  "dmgSizeMB": "100.5",
-  "dmgSha256": "83f8d3d2397588654eee03cf113f07953b5e43b79fbdd19cffe0150716074a86",
-  "zipFile": "plaakz-1.4.0-arm64.zip",
-  "zipUrl": "https://github.com/peskovsky18/plaakz/releases/download/v1.4.0/plaakz-1.4.0-arm64.zip",
+  "dmgFile": "plaakz-1.4.1-arm64.dmg",
+  "dmgUrl": "https://github.com/peskovsky18/plaakz/releases/download/v1.4.1/plaakz-1.4.1-arm64.dmg",
+  "dmgSizeMB": "101.1",
+  "dmgSha256": "062a855093f8fc67bf69c0461d757df8d7a467c84253acec9975d1ef0f73a1e2",
+  "zipFile": "plaakz-1.4.1-arm64.zip",
+  "zipUrl": "https://github.com/peskovsky18/plaakz/releases/download/v1.4.1/plaakz-1.4.1-arm64.zip",
   "zipSizeMB": "97.6",
-  "zipSha256": "d284a42a88d5753e7391b73ce3b0e1e435702f7ad5bd9ce27e85008b258b4228"
+  "zipSha256": "3ab06c5f71e4e3695fb379089cc8db3fdefd9f9b9ae3ababbf0fa221bf5648f7"
 }
